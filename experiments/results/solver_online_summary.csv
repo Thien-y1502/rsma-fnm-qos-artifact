@@ -1,0 +1,4 @@
+solver,mean_t,mean_online_ms,ratio_vs_scalar
+Scalar bisection,0.276946,0.2315,1.000
+Neural + scalar verifier,0.276947,0.3878,1.675
+Generic HiGHS LP,0.276946,16.3625,70.680

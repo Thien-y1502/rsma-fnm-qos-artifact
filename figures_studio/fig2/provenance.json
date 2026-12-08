@@ -1,0 +1,28 @@
+{
+  "stem": "fig2",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:52:07.959391+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig2.pdf",
+      "sha256": "fa9ec45c1585c9b5141ba9ba8732a87b550524dbd0cf5a27e6230728fe144aff"
+    },
+    "svg": {
+      "file": "fig2.svg",
+      "sha256": "bcbce6e23e9a89e67d876c3af9b87f1f1042b85c46fe7aba7b626ec3560d5f5b"
+    },
+    "png": {
+      "file": "fig2.png",
+      "sha256": "57d099afa8715526016ba62114d4e3447a10fd4c6d742f8d7c212ea0f23911f5"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "fnm_cdf_curves.csv",
+      "sha256": "2b473c44872d1ae63840e2992645641800c3d10b5cfa009f5c8a73cf96fcadee"
+    }
+  ],
+  "notes": "Analytic FNM CDF crossing and threshold-local exact worst endpoint at s_- = 1.2 (m = 1.5, Omega = 1)."
+}

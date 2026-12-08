@@ -1,0 +1,32 @@
+{
+  "stem": "fig4",
+  "preset": "ieee_journal",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T18:50:20.552718+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig4.pdf",
+      "sha256": "043db89114a5496cc78117f2299d2eb9f8248529dc73b2157f887ef86f12a7f2"
+    },
+    "svg": {
+      "file": "fig4.svg",
+      "sha256": "7d23ac56f5f562f7aa3ea004c795dff2f8b53d510503b8c434d3b5a83dd841e7"
+    },
+    "png": {
+      "file": "fig4.png",
+      "sha256": "70e7709da2a4d0454f637302dcf313ce8ae2d14e401e60e137bfd308d672e012"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "solver_online_summary.csv",
+      "sha256": "4d73145814642d509001c6673df6ce2c91a7e7c0a8921adf98bab9c2f787ac01"
+    },
+    {
+      "path": "solver_by_q.csv",
+      "sha256": "ad0afe55c13c855a9643cea94a72a6d3b9a74ae70461186f24c35f74c363ffd7"
+    }
+  ],
+  "notes": "Held-out solver-only time comparison and component runtime scaling across Q in {2, 3, 4, 6}."
+}
