@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this artifact, please cite the accompanying manuscript and repository."
-title: "Exact Low-Outage Quantiles and Robust QoS Allocation for SISO RSMA over Fluctuating Nakagami-m Fading — Reproducibility & Figure Artifact"
+title: "Exact Low-Outage Quantiles and Scalar QoS Optimization for RSMA Over Fluctuating Nakagami-m Fading — Reproducibility & Figure Artifact"
 version: "1.0.0"
 date-released: "2026-12-09"
 license: MIT

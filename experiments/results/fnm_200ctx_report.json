@@ -1,0 +1,144 @@
+{
+  "baseline_200ctx": [
+    {
+      "method": "exact_endpoint_s_minus",
+      "n_contexts": 200,
+      "unresolved": 0,
+      "viol_count": 0,
+      "viol_rate": 0.0,
+      "mean_worst_outage": 0.05000000000698721,
+      "max_worst_outage": 0.05000000011446137,
+      "mean_t": 0.2129960347123233,
+      "mean_t_gap_vs_exact": 0.0,
+      "mean_total_ms": 1.3409750026767142
+    },
+    {
+      "method": "midpoint_s",
+      "n_contexts": 200,
+      "unresolved": 0,
+      "viol_count": 200,
+      "viol_rate": 1.0,
+      "mean_worst_outage": 0.07232834615328973,
+      "max_worst_outage": 0.1790084123647753,
+      "mean_t": 0.22511291933640679,
+      "mean_t_gap_vs_exact": 0.012116884624083469,
+      "mean_total_ms": 1.3510909999604337
+    },
+    {
+      "method": "upper_s_plus",
+      "n_contexts": 200,
+      "unresolved": 0,
+      "viol_count": 200,
+      "viol_rate": 1.0,
+      "mean_worst_outage": 0.0799355373498185,
+      "max_worst_outage": 0.22258888026209264,
+      "mean_t": 0.22843642189223828,
+      "mean_t_gap_vs_exact": 0.015440387179914979,
+      "mean_total_ms": 1.375174498243723
+    },
+    {
+      "method": "lipschitz_J8",
+      "n_contexts": 200,
+      "unresolved": 85,
+      "viol_count": 0,
+      "viol_rate": 0.0,
+      "mean_worst_outage": 0.01451427027557458,
+      "max_worst_outage": 0.041721390283286766,
+      "mean_t": 0.10232561996779622,
+      "mean_t_gap_vs_exact": -0.11067041474452707,
+      "mean_total_ms": 3.362082001112867
+    },
+    {
+      "method": "lipschitz_J32",
+      "n_contexts": 200,
+      "unresolved": 9,
+      "viol_count": 0,
+      "viol_rate": 0.0,
+      "mean_worst_outage": 0.03506595197797746,
+      "max_worst_outage": 0.04794198858454122,
+      "mean_t": 0.19010946417127342,
+      "mean_t_gap_vs_exact": -0.022886570541049877,
+      "mean_total_ms": 10.420516501471866
+    },
+    {
+      "method": "lipschitz_J128",
+      "n_contexts": 200,
+      "unresolved": 0,
+      "viol_count": 0,
+      "viol_rate": 0.0,
+      "mean_worst_outage": 0.04632171465134286,
+      "max_worst_outage": 0.04948624439351447,
+      "mean_t": 0.21040443936886732,
+      "mean_t_gap_vs_exact": -0.0025915953434559923,
+      "mean_total_ms": 32.078160501259845
+    }
+  ],
+  "boundary_high_eps": [
+    {
+      "epsilon": 0.5,
+      "n_high_m": 60,
+      "endpoint_s_minus_breaches": 0,
+      "endpoint_breach_rate": 0.0,
+      "endpoint_max_outage": 0.5000000005603745,
+      "lipschitz_J64_unresolved": 0
+    },
+    {
+      "epsilon": 0.85,
+      "n_high_m": 60,
+      "endpoint_s_minus_breaches": 21,
+      "endpoint_breach_rate": 0.35,
+      "endpoint_max_outage": 0.8526666707466442,
+      "lipschitz_J64_unresolved": 0
+    },
+    {
+      "epsilon": 0.95,
+      "n_high_m": 60,
+      "endpoint_s_minus_breaches": 60,
+      "endpoint_breach_rate": 1.0,
+      "endpoint_max_outage": 0.9828033644925913,
+      "lipschitz_J64_unresolved": 0
+    }
+  ],
+  "q_scaling_scalar_vs_lp": [
+    {
+      "Q": 2,
+      "n_contexts": 20,
+      "scalar_mean_ms": 1.0726599983172491,
+      "lp_mean_ms": 65.275470004417,
+      "speedup": 60.853830763540024,
+      "max_t_diff": 2.7488567866384983e-08
+    },
+    {
+      "Q": 4,
+      "n_contexts": 20,
+      "scalar_mean_ms": 0.9439150016987696,
+      "lp_mean_ms": 62.31456000532489,
+      "speedup": 66.01713066661405,
+      "max_t_diff": 1.057560439221561e-08
+    },
+    {
+      "Q": 6,
+      "n_contexts": 20,
+      "scalar_mean_ms": 1.1107100028311834,
+      "lp_mean_ms": 71.43821000354365,
+      "speedup": 64.31760749560975,
+      "max_t_diff": 6.373738870024681e-09
+    },
+    {
+      "Q": 8,
+      "n_contexts": 20,
+      "scalar_mean_ms": 0.8297299937112257,
+      "lp_mean_ms": 64.26298500737175,
+      "speedup": 77.45047846219894,
+      "max_t_diff": 4.7330104280263186e-09
+    },
+    {
+      "Q": 12,
+      "n_contexts": 20,
+      "scalar_mean_ms": 1.0123350046342239,
+      "lp_mean_ms": 84.73280000325758,
+      "speedup": 83.70035572747301,
+      "max_t_diff": 3.092281986027956e-09
+    }
+  ]
+}

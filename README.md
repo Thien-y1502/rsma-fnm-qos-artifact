@@ -1,8 +1,8 @@
-# Exact Low-Outage Quantiles and Robust QoS Allocation for SISO RSMA over Fluctuating Nakagami-m Fading
+# Exact Low-Outage Quantiles and Scalar QoS Optimization for RSMA Over Fluctuating Nakagami-m Fading
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 
-Reproducible CSV summaries and publication figure generation scripts for FNM quantile bounds and scalar RSMA QoS feasibility benchmarks.
+Reproducible FNM quantile evaluations, 200-context midpoint/upper/Lipschitz baselines, Q=2..12 scalar-vs-LP scaling, and high-outage boundary audit.
 
 ## Repository Structure
 
