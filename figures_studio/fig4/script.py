@@ -9,7 +9,7 @@ PAPER_DIR = Path(__file__).resolve().parents[2]
 STUDIO_DIR = PAPER_DIR.parent / "_SHARED_Q1_STUDIO_V2"
 sys.path.insert(0, str(STUDIO_DIR))
 
-from q1_figure_kit import apply_style, style_axes, export_figure, ortho_callout, OI
+from q1_figure_kit import apply_style, style_axes, export_figure, add_clean_lateral_callout, place_top_legend, OI
 
 apply_style(preset="ieee_journal", base_font=9.5, title_font=10.0, tick_font=8.8, legend_font=8.8)
 
@@ -21,8 +21,8 @@ with on_csv.open("r", encoding="utf-8", newline="") as fh:
 with q_csv.open("r", encoding="utf-8", newline="") as fh:
     q_rows = list(csv.DictReader(fh))
 
-fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(7.45, 3.15), gridspec_kw={"width_ratios": [1.0, 1.20]})
-fig.subplots_adjust(left=0.095, right=0.985, top=0.81, bottom=0.19, wspace=0.28)
+fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(7.45, 3.45), gridspec_kw={"width_ratios": [1.0, 1.20]})
+fig.subplots_adjust(left=0.095, right=0.985, bottom=0.18, wspace=0.28)
 
 # Panel (a): Held-out online solver comparison (log y)
 s_labels = ["Scalar\nbisection", "Neural +\nscalar", "Generic\nHiGHS LP"]
@@ -43,14 +43,16 @@ ax0.set_title("(a) Held-Out Online Comparison", fontsize=9.6, fontweight="bold",
 style_axes(ax0, grid="major")
 ax0.xaxis.grid(False)
 
-ortho_callout(
+add_clean_lateral_callout(
     ax0,
-    "LP / scalar median\nratio: 71.36x",
     xy=(2.0, 10.5),
-    xytext=(0.75, 11.5),
+    xytext=(1.38, 12.0),
+    text="LP / scalar median\nratio: 71.36x",
     color=OI["vermilion"],
-    mode="vh",
-    fontsize=8.6,
+    side="left",
+    shrinkB=5.0,
+    fontsize=9.0,
+    bold=True,
 )
 
 # Panel (b): Component computation by user count Q
@@ -84,7 +86,7 @@ handles = [
     Line2D([0], [0], color=OI["vermilion"], marker="s", linewidth=1.8, markersize=5.6, label="Generic HiGHS LP online"),
     Line2D([0], [0], color=OI["orange"], marker="^", linestyle="--", linewidth=1.8, markersize=6.0, label="Interval-quantile stage"),
 ]
-fig.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.52, 0.975), ncol=3, frameon=False, fontsize=8.8, columnspacing=1.3)
+place_top_legend(fig, handles=handles, labels=[h.get_label() for h in handles], ncol=3, y=0.91, top_margin=0.77, fontsize=9.0)
 
 out_dir = Path(__file__).resolve().parent
 overleaf_pdf = PAPER_DIR / "overleaf_package" / "fig4.pdf"
