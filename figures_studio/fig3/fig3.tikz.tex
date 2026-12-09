@@ -51,12 +51,12 @@
   (or $\epsilon \le F_{s_-}(x_0)$)
 };
 
-\node[box=oiGreen, text width=3.95cm, minimum height=0.95cm] (yes) at ($(test.east) + (3.20cm, 0.65cm)$) {
+\node[box=oiGreen, text width=3.95cm, minimum height=0.95cm] (yes) at ($(test.east) + (3.35cm, 0.68cm)$) {
   \btitle{Exact Endpoint $s_-$}\\
   $[\underline{\kappa}, \overline{\kappa}]$ brackets $F_{s_-}^{-1}(\epsilon)$
 };
 
-\node[box=oiOrange, text width=3.95cm, minimum height=0.95cm] (no) at ($(test.east) + (3.20cm, -0.65cm)$) {
+\node[box=oiOrange, text width=3.95cm, minimum height=0.95cm] (no) at ($(test.east) + (3.35cm, -0.68cm)$) {
   \btitle{Continuum Enclosure}\\
   Partition $[s_-, s_+]$ + Lipschitz
 };
@@ -68,20 +68,21 @@
 };
 
 \draw[oarr, oiSlate] (in.east) -- (test.west);
-\coordinate (tfork) at ($(test.east) + (0.48cm, 0)$);
+\coordinate (tfork) at ($(test.east) + (0.55cm, 0)$);
 \draw[line width=1.15pt, oiGold] (test.east) -- (tfork);
-\draw[oarr, oiGreen]  (tfork) |- node[pos=0.72, above=1.5pt, font=\rmfamily\fontsize{8.8}{10}\selectfont\bfseries, text=oiGreen] {Yes} (yes.west);
-\draw[oarr, oiOrange] (tfork) |- node[pos=0.72, below=1.5pt, font=\rmfamily\fontsize{8.8}{10}\selectfont\bfseries, text=oiOrange] {No}  (no.west);
+\draw[oarr, oiGreen]  (tfork) |- node[pos=0.72, above=2.5pt, font=\rmfamily\fontsize{8.8}{10}\selectfont\bfseries, text=oiGreen] {Yes} (yes.west);
+\draw[oarr, oiOrange] (tfork) |- node[pos=0.72, below=2.5pt, font=\rmfamily\fontsize{8.8}{10}\selectfont\bfseries, text=oiOrange] {No}  (no.west);
 
 \coordinate (qjoin) at ($(yes.east)!0.5!(no.east) + (0.42cm, 0)$);
 \draw[line width=1.15pt, oiGreen, rounded corners=3pt]  (yes.east) -| (qjoin);
 \draw[line width=1.15pt, oiOrange, rounded corners=3pt] (no.east) -| (qjoin);
 \draw[oarr, oiBlue] (qjoin) -- (qout.west);
 
+\coordinate (leftTrack) at ($(in.west) + (-0.42cm, 0)$);
 \node[hdr, text=oiBlue] (Ta) at ($(in.north west |- yes.north) + (0, 0.38cm)$)
   {(a) Probability-Level Extremization: Select Exact Lower Endpoint or Continuum Enclosure};
 \begin{scope}[on background layer]
-  \node[layerframe=oiBlue, fit=(Ta)(in)(test)(yes)(no)(qout)] (Fa) {};
+  \node[layerframe=oiBlue, fit=(Ta)(in)(test)(yes)(no)(qout)(leftTrack)] (Fa) {};
 \end{scope}
 
 % STAGE (b) BOTTOM: BRACKET ROBUST QoS OPTIMUM
@@ -119,11 +120,10 @@
 \node[hdr, text=oiGreen] (Tb) at ($(aff.north west) + (0, 0.38cm)$)
   {(b) Power-Domain Feasibility and QoS Bracketing (Non-Terminal Cases Remain Explicitly Unresolved)};
 \begin{scope}[on background layer]
-  \node[layerframe=oiGreen, fit=(Tb)(aff)(sca)(bis)(sol)] (Fb) {};
+  \node[layerframe=oiGreen, fit=(Tb)(aff)(sca)(bis)(sol)(leftTrack |- aff)(qout.east |- sol)] (Fb) {};
 \end{scope}
 
 \coordinate (gapY) at ($(Fa.south)!0.50!(Fb.north)$);
-\coordinate (leftTrack) at ($(Fb.west) + (-0.42cm, 0)$);
 \draw[oarr, oiBlue] (qout.south) |- (gapY) -| (leftTrack |- aff.west) -- (aff.west);
 
 \end{tikzpicture}

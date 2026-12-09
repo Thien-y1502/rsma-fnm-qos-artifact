@@ -53,7 +53,7 @@ styles = ["-", "--", "-.", ":"]
 fig, (ax0, ax1, ax2) = plt.subplots(
     1, 3, figsize=(7.65, 3.15), gridspec_kw={"wspace": 0.34, "width_ratios": [1.05, 0.95, 1.05]}
 )
-fig.subplots_adjust(left=0.075, right=0.985, bottom=0.19)
+fig.subplots_adjust(left=0.075, right=0.985, top=0.81, bottom=0.19)
 
 # Panel (a): Full gain axis showing global CDF crossing
 for s, col, ls in zip(s_values, colors, styles):
@@ -107,18 +107,18 @@ add_clean_lateral_callout(
 )
 add_clean_lateral_callout(
     ax2,
-    xy=(x0, 0.36),
-    xytext=(0.065, 0.43),
+    xy=(x0, 0.54),
+    xytext=(0.085, 0.54),
     text=r"$x_0 = 0.278\Omega$",
     color=OI["slate"],
     side="left",
-    shrinkB=5.0,
+    shrinkB=4.5,
     fontsize=9.0,
     bold=True,
 )
 
 ax2.set_xlim(1e-3, 0.45)
-ax2.set_ylim(-0.01, 0.56)
+ax2.set_ylim(-0.01, 0.62)
 ax2.set_xlabel(r"Threshold $x / \Omega$", fontsize=9.0)
 ax2.set_ylabel(r"FNM Outage CDF $F_s(x)$", fontsize=9.0)
 ax2.set_title(r"(c) Lower Endpoint ($x \leq x_0$)", fontsize=9.5, fontweight="bold", pad=7)
@@ -126,7 +126,7 @@ style_axes(ax2, grid="major")
 
 handles = [Line2D([0], [0], color=col, linestyle=ls, linewidth=1.7, label=f"$s = {s:g}$") for s, col, ls in zip(s_values, colors, styles)]
 handles.append(Line2D([0], [0], color=OI["green"], linestyle="--", linewidth=1.25, label=r"$\epsilon = 0.05$"))
-place_top_legend(fig, handles=handles, labels=[h.get_label() for h in handles], ncol=5, y=0.91, top_margin=0.77, fontsize=9.0)
+place_top_legend(fig, handles=handles, labels=[h.get_label() for h in handles], ncol=5, y=1.01, fontsize=9.0)
 
 out_dir = Path(__file__).resolve().parent
 overleaf_pdf = PAPER_DIR / "overleaf_package" / "fig2.pdf"

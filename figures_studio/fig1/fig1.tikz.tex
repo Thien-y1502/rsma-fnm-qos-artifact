@@ -71,10 +71,11 @@
 \draw[oarr, oiGreen]  (joinX) -- (xs.west);
 \draw[oarr, oiSlate]  (xs.east) -- (unc.west);
 
+\coordinate (leftTrack) at ($(gm.west) + (-0.30cm, 0)$);
 \node[hdr, text=oiBlue] (Ta) at ($(gm.north west) + (0, 0.40cm)$)
   {(a) Mean-Normalized Fluctuating Nakagami-$m$ (FNM) Channel with Interval Uncertainty};
 \begin{scope}[on background layer]
-  \node[layerframe=oiBlue, fit=(Ta)(gm)(ws)(xs)(unc)] (Fa) {};
+  \node[layerframe=oiBlue, fit=(Ta)(gm)(ws)(xs)(unc)(leftTrack)] (Fa) {};
 \end{scope}
 
 % =====================================================================
@@ -104,7 +105,7 @@
   Residual $0 \le \beta_q \le \bar{\beta}_q$
 };
 
-\node[box=oiSlate, text width=3.60cm, minimum height=1.80cm] (out) at ($(com.east)!0.5!(prv.east) + (2.55cm, 0)$) {
+\node[box=oiSlate, text width=3.60cm, minimum height=1.80cm] (out) at ($(com.east)!0.5!(prv.east) + (3.05cm, 0)$) {
   \btitle{Marginal Outages}\\[3pt]
   $\sup_{s} \mathbb{P}_s(\gamma_{c,q} < \theta_c) \le \epsilon_{c,q}$\\
   $\sup_{s} \mathbb{P}_s(\gamma_{p,q} < \theta_q) \le \epsilon_{p,q}$
@@ -116,7 +117,7 @@
 \draw[oarr, oiGreen]  (chfork) |- (com.west);
 \draw[oarr, oiOrange] (chfork) |- (prv.west);
 
-\coordinate (outjoin) at ($(com.east)!0.5!(prv.east) + (0.42cm, 0)$);
+\coordinate (outjoin) at ($(com.east)!0.5!(prv.east) + (0.45cm, 0)$);
 \draw[line width=1.15pt, oiGreen, rounded corners=3pt]  (com.east) -| (outjoin);
 \draw[line width=1.15pt, oiOrange, rounded corners=3pt] (prv.east) -| (outjoin);
 \draw[oarr, oiSlate] (outjoin) -- (out.west);
@@ -124,7 +125,7 @@
 \node[hdr, text=oiGreen] (Tb) at ($(bs.north west |- com.north) + (0, 0.40cm)$)
   {(b) SISO RSMA Downlink: Shared Gain Realization Across Common and Imperfect-SIC Private Stages};
 \begin{scope}[on background layer]
-  \node[layerframe=oiGreen, fit=(Tb)(bs)(ch)(com)(prv)(out)] (Fb) {};
+  \node[layerframe=oiGreen, fit=(Tb)(bs)(ch)(com)(prv)(out)(leftTrack |- bs)(unc.east |- out)] (Fb) {};
 \end{scope}
 
 \end{tikzpicture}
